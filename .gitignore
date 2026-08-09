@@ -1,0 +1,20 @@
+node_modules/
+.env
+*.env
+
+# Firebase Admin credentials
+firebase-adminsdk*.json
+
+# React Native
+android/.gradle/
+android/app/build/
+android/build/
+ios/Pods/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+
+# Logs
+*.log
